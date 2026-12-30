@@ -5,7 +5,7 @@ from another CD-i core or from an emulator. It has a board-neutral top,
 `cdi_core`, with its memories in one SDRAM; `cdi_490` adds the 490's Digital
 Video board. The [DE25 lane](../../boards/de25nano/cdi/README.md) builds it into
 a development package and has run it on kits. Its recipe, `fes.cdi` in
-`config/core-recipes.toml`, is for builds and kit tests; it is in no catalog. A mouse and two pads are its pointing devices; a light gun is not
+`fes/core.toml`, is for builds and kit tests; it is in no catalog. A mouse and two pads are its pointing devices; a light gun is not
 connected yet.
 
 ## What it is today
