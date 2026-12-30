@@ -17,8 +17,8 @@ as the [Atari ST](https://github.com/fes-system/fes-atari-st/blob/main/boards/de
 
 It has a simulated component and a package producer,
 `../producers/build_cdi_package.py`, on the shared machine producer. The DE25
-recipe `fes.cdi` in `config/core-recipes.toml` seals and kit-tests it
-([kit HIL](../../../../../docs/de25-kit-hil.md#cd-i)); it is in no catalog. The package declares fes.computer 1.1: the
+recipe `fes.cdi` in `fes/core.toml` seals and kit-tests it
+([kit HIL](https://github.com/fes-system/fes/blob/main/docs/de25-kit-hil.md#cd-i)); it is in no catalog. The package declares fes.computer 1.1: the
 shell's video, keyboard, audio and session display, HPS DDR, the CD drive and
 the window. The player has no keyboard, but the runtime refuses a standard
 DE25 machine without one (its first kit run, 21 Dec 2026, stopped there), so
