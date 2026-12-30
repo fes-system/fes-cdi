@@ -2,6 +2,7 @@
 # fes reads this family's recipe and simulations from here.
 version = 1
 family = "cdi"
+fes_ref = "3ff6362ea9f3b1e3b510f36296a09fcf089f15a6"
 cores = ["fes.cdi"]
 
 # What the DE25 seal gate needs to know about this family's package: its
